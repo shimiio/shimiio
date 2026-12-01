@@ -1,25 +1,44 @@
-# Hi there👋
+```console
+shimi@kasian:~$ whoami
+Pavlo — .NET developer near Vienna,
+looking for a job in Austria
 
-**Self-taught .NET Backend Developer | Vienna, Austria**  
-Focused on readable and secure architecture.
+shimi@kasian:~$ cat interests.txt
+backend by day, lower-level stuff by night:
+terminals in Rust, ESP32 boards, local LLMs
 
----
+shimi@kasian:~$ ls ~/projects
+pare/  kel/  weather-app/
+```
 
-## Featured
+### ~/projects
 
-**[Pare — Subscription Manager](https://pare.kasian.dev)**
-> ASP.NET Core · Clean Architecture · CQRS · Docker · CI/CD, deployed on Hetzner.\
-> Includes a manual OWASP Top 10 security audit.
-> 
-> 🔗 [Live Demo](https://pare.kasian.dev) | 💻 [Source Code](https://github.com/shimiio/pare-app)
+| | project | what it is |
+|---|---|---|
+| 🍐 | **[Pare](https://github.com/shimiio/pare-app)** | Subscription manager. ASP.NET Core, Clean Architecture + CQRS, PostgreSQL, React. Live at [pare.kasian.dev](https://pare.kasian.dev) |
+| k▌ | **[Kel](https://github.com/shimiio/kel-terminal)** | Terminal emulator in Rust. Projects remember their tabs, directories and startup commands. I use it every day |
+| ☁️ | **[weather-app](https://github.com/shimiio/weather-app)** | Weather app with a small ASP.NET Core minimal API that keeps the API key off the frontend. Live at [weather.kasian.dev](https://weather.kasian.dev/) |
 
----
+### ~/stack
 
-## Stack
+<p align="center">
+  <b>backend</b><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark" height="40" />
+</p>
 
-**Backend & Architecture:**  
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)\
-`CQRS` `MediatR` `FluentValidation` `Hangfire` `EF Core`
+<p align="center">
+  <b>frontend</b><br>
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,astro&theme=dark" height="40" />
+</p>
 
-**Frontend:**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<p align="center">
+  <b>other</b><br>
+  <img src="https://skillicons.dev/icons?i=rust,docker,linux,githubactions,cloudflare&theme=dark" height="40" />
+</p>
+
+### ~/links
+
+[![kasian.dev](https://img.shields.io/badge/kasian.dev-portfolio_%26_thoughts-1a1b26?style=flat-square&labelColor=7c3aed)](https://kasian.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-1a1b26?style=flat-square&logo=linkedin&labelColor=0a66c2)](https://www.linkedin.com/in/pavlo-kasian-504691419/)
+
+<sub>shimi@kasian:~$ ▌</sub>
