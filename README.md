@@ -13,11 +13,11 @@ pare/  kel/  weather-app/
 
 ### ~/projects
 
-| | project | what it is |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | project | what it is |
 |---|---|---|
-| 🍐 | **[Pare](https://github.com/shimiio/pare-app)** | Subscription manager. ASP.NET Core, Clean Architecture + CQRS, PostgreSQL, React. Live at [pare.kasian.dev](https://pare.kasian.dev) |
-| k▌ | **[Kel](https://github.com/shimiio/kel-terminal)** | Terminal emulator in Rust. Projects remember their tabs, directories and startup commands. I use it every day |
-| ☁️ | **[weather-app](https://github.com/shimiio/weather-app)** | Weather app with a small ASP.NET Core minimal API that keeps the API key off the frontend. Live at [weather.kasian.dev](https://weather.kasian.dev/) |
+| <a href="https://github.com/shimiio/pare-app"><img src="assets/pare.png" width="36" height="36" alt="Pare" /></a> | **[Pare](https://github.com/shimiio/pare-app)** | Subscription manager. ASP.NET Core, Clean Architecture + CQRS, PostgreSQL, React. Live at [pare.kasian.dev](https://pare.kasian.dev) |
+| <a href="https://github.com/shimiio/kel-terminal"><img src="assets/kel.png" width="36" height="36" alt="Kel" /></a> | **[Kel](https://github.com/shimiio/kel-terminal)** | Terminal emulator in Rust. Projects remember their tabs, directories and startup commands. I use it every day |
+| <a href="https://github.com/shimiio/weather-app"><img src="assets/weather.png" width="36" height="36" alt="weather-app" /></a> | **[weather&#8209;app](https://github.com/shimiio/weather-app)** | Weather app with a small ASP.NET Core minimal API that keeps the API key off the frontend. Live at [weather.kasian.dev](https://weather.kasian.dev/) |
 
 ### ~/stack
 
